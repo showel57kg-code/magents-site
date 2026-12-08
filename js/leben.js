@@ -12,7 +12,7 @@ const FIG = {
   scout :{name:'Scout' ,role:'Registry'  ,c:'#2F6FE0',flip:true ,task:"Searches the Registry for the shop that fits your customer's wish — for example a used iPhone 15 in Lisbon."},
   mo    :{name:'Mo'    ,role:'Exchange'  ,c:'#E8503A',flip:false,task:"Speaks for the shop. Bids and counter-bids until there is a contract — or a polite walk-away."},
   ohm   :{name:'Ohm'   ,role:'Inspector' ,c:'#7A45C9',flip:true ,task:"Checks every document and verifies each signed object, so both sides can trust what was agreed."},
-  keeper:{name:'Keeper',role:'Bank & escrow',c:'#2BAE8C',flip:true ,task:"Holds the money safe until the hand-over is done. Then it is released — not a minute earlier."},
+  keeper:{name:'Keeper',role:'Escrow',c:'#2BAE8C',flip:true ,task:"Keeps the money in the shop's own Stripe account until the delivery receipt is signed. Then it is paid out — not a minute earlier."},
   dash  :{name:'Dash'  ,role:'Delivery'  ,c:'#8FB10F',flip:true ,task:"Carries the hand-off to the shop or the carrier. Deal done means the parcel moves."}
 };
 const ORDER = ['scout','mo','keeper','ohm','dash'];

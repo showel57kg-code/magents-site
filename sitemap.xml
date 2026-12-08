@@ -2,4 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://magents.store/</loc></url>
 <url><loc>https://magents.store/llms.txt</loc></url>
+<url><loc>https://magents.store/a2a/</loc></url>
+<url><loc>https://magents.store/terms/</loc></url>
+<url><loc>https://magents.store/privacy/</loc></url>
 </urlset>
