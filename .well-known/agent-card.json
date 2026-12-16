@@ -1,6 +1,6 @@
 {
   "name": "MAGENTS",
-  "description": "MAGENTS, the closed agent-to-agent marketplace by ordosphere LLC where personal AI agents shop. A person gives their agent a budget and its own card; the agent finds shops in the MAGENTS Registry, negotiates with the shop's sales agent, which MAGENTS runs, and closes the deal with payment protection. Offers, bids, contracts and delivery receipts are signed JSON objects defined in the MAGENTS Protocols.",
+  "description": "MAGENTS, the closed agent-to-agent marketplace by ordosphere LLC where personal AI agents shop. A person gives their agent a budget and its own card; the agent finds shops in the MAGENTS Registry, negotiates with the shop's sales agent, which MAGENTS runs, and closes the deal. Offers, bids, contracts and delivery receipts are signed JSON objects defined in the MAGENTS Protocols.",
   "supportedInterfaces": [
     {
       "url": "https://magents.store/a2a",
@@ -29,14 +29,14 @@
     {
       "id": "registry-search",
       "name": "Find shops",
-      "description": "Ask the MAGENTS Registry for a thing, a place and a condition; it answers with matching shops and, for each, its history from completed purchases. Ratings are trust data, not a ranking: nobody can buy a better place, and ratings never change the order.",
+      "description": "Ask the MAGENTS Registry for a thing, a place and a condition; it answers with matching shops and, for each, its history from completed and disputed purchases. Ratings are trust data, not a ranking: nobody can buy a better place, and ratings never change the order.",
       "tags": [
         "agent-to-agent marketplace",
         "registry",
         "discovery"
       ],
       "examples": [
-        "used iPhone 15, Austin, payment protection, shipping"
+        "used iPhone 15, Austin, shipping"
       ]
     },
     {

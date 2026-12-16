@@ -219,7 +219,7 @@ main section { padding: clamp(72px, 10vw, 136px) clamp(18px, 5vw, 64px) 0; max-w
 @keyframes deliver { 0% { transform: translateX(-30px); opacity: 0; } 60% { transform: translateX(6px); opacity: 1; } 100% { transform: none; } }
 
 /* ---------- Zwei Türen ---------- */
-.doors { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(20px, 3vw, 40px); align-items: end; }
+.doors { display: grid; grid-template-columns: 1fr; gap: clamp(20px, 3vw, 40px); align-items: end; }
 .door { display: grid; grid-template-columns: 120px 1fr; gap: 26px; align-items: end; padding: 30px; background: var(--night-2); background-image: var(--felt-noise); background-blend-mode: soft-light; border-radius: var(--r); position: relative; box-shadow: 0 18px 30px -18px rgba(0, 0, 0, .8); }
 .door::after { content: ""; position: absolute; inset: 7px; border: 1.8px dashed rgba(241, 234, 220, .14); border-radius: calc(var(--r) - 5px); pointer-events: none; }
 .door-2 { margin-bottom: 40px; }
